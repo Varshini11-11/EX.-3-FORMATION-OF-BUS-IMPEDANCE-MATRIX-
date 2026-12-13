@@ -71,6 +71,8 @@ ZBUS=Zbus
 ```
 # OUTPUT:
 
+<img width="782" height="337" alt="image" src="https://github.com/user-attachments/assets/722cd081-9473-466a-a914-e65d3471eb25" />
+
 # RESULT: 
 Bus impedance Matrix for the given network is formed using Mat Lab program and 
 verified the calculated values with the output result.
